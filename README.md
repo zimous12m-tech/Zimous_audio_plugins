@@ -1,48 +1,89 @@
-# Zimous Audio Plugins 🎛️
+# 🎛️ Zimous VST3 Audio Plugins Suite
 
-Bem-vindo ao repositório oficial dos **Zimous Audio Plugins**! 
+![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge&logo=windows)
+![Format](https://img.shields.io/badge/Format-VST3-green?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B)
+![Framework](https://img.shields.io/badge/Framework-JUCE-orange?style=for-the-badge)
 
-Esta é uma coleção de plugins de áudio no formato **VST3**, desenvolvidos para expandir suas possibilidades criativas na produção musical e mixagem.
+Coleção de plugins de áudio **VST3** desenvolvidos em **C++** com o framework **JUCE** e **CMake**. Focados em mistura, espacialização, dinâmica, saturação/transformadores e conforto psicoacústico para produção musical e pós-produção.
 
-## ⚠️ Status de Compatibilidade
+> ⚠️ **Status de Compatibilidade:**
+> * 🖥️ **Atualmente:** Apenas para **Windows** (arquivos compactados em `.rar`).
+> * 🍎 **Em breve:** Versão para **macOS**.
+> * 🎚️ **Formato:** Exclusivamente **VST3**.
 
-*   **Sistema Operacional:** Atualmente disponível **apenas para Windows**.
-*   **Formato:** Exclusivamente **VST3**.
-*   **Versão para Mac:** 🍎 Em desenvolvimento. Em breve estará disponível neste repositório!
+---
 
 ## 📦 Plugins Incluídos
 
-Atualmente, o repositório conta com os seguintes plugins (disponíveis em arquivos `.rar`):
+### 1. Zimous UnfairKid 🎚️
+* **Categoria:** Compressor / Dinâmica com estágios analógicos.
+* **Descrição:** Compressor com caráter analógico, estágios de transformador e *oversampling* integrado (com modos para mistura em tempo real e maior qualidade no *export*), concebido para dar densidade e controlo dinâmico sem perder musicalidade.
 
-*   **Zimous Stage**
-*   **Zimous Sum in G**
-*   **Zimous Psico Comfort**
-*   **ZS Spatial Node**
-*   **Zimous Dual Dynamics**
-*   **ARDWHERE**
-*   **Zimous_unfairKid**
+### 2. StageNodeSystem (`ZS Spatial Node` & `ZS Acoustic Stage`) 🌌
+* **Categoria:** Espacialização e Palco Acústico.
+* **Descrição:** Sistema composto por dois módulos complementares para trabalhar profundidade, posicionamento espacial e sensação de espaço/palco na mistura, ajudando a separar planos sonoros com clareza.
 
-## 🛠️ Como Instalar (Windows)
+### 3. ARDOWHERE 🎸
+* **Categoria:** Processamento analógico / Caráter e modelação.
+* **Descrição:** Plugin focado em modelação de caráter e cor sonora com interface temática personalizada e otimizações de desempenho para sessões de mistura.
 
-Como os arquivos estão compactados no formato `.rar`, você precisará de um descompactador (como WinRAR, 7-Zip ou PeaZip) para acessá-los.
+### 4. Zimous Psico Comfort 🧠
+* **Categoria:** Psicoacústica / Conforto auditivo.
+* **Descrição:** Ferramenta orientada para o conforto psicoacústico e equilíbrio de escuta, ajudando a reduzir fadiga auditiva e asperezas durante sessões prolongadas ou na fase de mistura/masterização.
+
+### 5. Zimo Stage (M/S) ↔️
+* **Categoria:** Processamento Mid/Side (M/S).
+* **Descrição:** Processador/emulador Mid/Side pensado para resolver conflitos de frequência e espaço entre o centro (*Mid*) e as laterais (*Side*), preservando a intenção estética da mistura.
+
+### 6. Multi-Bus Summing Mixer (Zimous Sum in G) 🔊
+* **Categoria:** *Summing* / Bus de mistura.
+* **Descrição:** Plugin de *summing* para aglutinar e somar barramentos/canais com caráter e coesão de mistura.
+
+### 7. Compressor Estilo Fairchild 🚧 *(Em Desenvolvimento)*
+* **Categoria:** Dinâmica / Emulação valvulada clássica.
+* **Descrição:** Projeto de compressor inspirado na arquitetura clássica tipo Fairchild, focado em suavidade, resposta dinâmica orgânica e calor harmónico.
+
+---
+
+## 🛠️ Tecnologias e Arquitetura
+
+* **Linguagem:** C++
+* **Framework:** JUCE
+* **Build System:** CMake
+* **Formato Principal:** VST3
+* **Destaques Técnicos:** *Oversampling* configurável (menor latência/consumo na mistura ao vivo e maior sobreamostragem para *render*/*export*) e otimização de CPU para uso prático em DAW.
+
+---
+
+## 💻 Instalação (Windows / VST3)
+
+Como os arquivos estão em formato `.rar`, siga os passos abaixo:
 
 1. Faça o download do arquivo `.rar` do plugin desejado.
-2. Extraia o conteúdo do arquivo.
-3. Mova a pasta ou o arquivo `.vst3` extraído para a pasta padrão de plugins VST3 do seu sistema Windows:
-   *   `C:\Program Files\Common Files\VST3`
-4. Abra sua DAW (Digital Audio Workstation), faça uma nova varredura de plugins (rescan) e o plugin aparecerá na sua lista.
+2. Extraia o conteúdo usando um descompactador (como **WinRAR** ou **7-Zip**).
+3. Copie a pasta/ficheiro `.vst3` extraído para o diretório padrão de VST3 do seu sistema:
+   * `C:\Program Files\Common Files\VST3`
+4. Abra a sua DAW (ex.: Reaper, FL Studio, Ableton) e faça um *rescan* aos plugins para que ele apareça na lista.
 
-*(Nota: Alguns arquivos podem conter instaladores `.exe`. Se for o caso, basta executá-los e seguir as instruções na tela).*
+---
 
 ## 🚀 Roadmap / Próximas Atualizações
 
 - [x] Lançamento da versão inicial (Windows / VST3)
-- [ ] Lançamento da versão para macOS (AU / VST3)
-- [ ] Migração de arquivos `.rar` para `.zip` (para facilitar a extração nativa)
-
-## 📄 Licença
-
-Este projeto é de uso pessoal/independente. Sinta-se à vontade para baixar, testar e usar em seus projetos musicais. Se possível, dê os créditos!
+- [x] *Zimous UnfairKid*, *ZS Spatial Node*, *ARDOWHERE*, *Zimo Stage*, *Multi-Bus Summing Mixer* e *Zimous Psico Comfort* prontos a usar.
+- [ ] Finalização do **Compressor estilo Fairchild**.
+- [ ] Lançamento da versão para **macOS**.
+- [ ] Migração dos arquivos de `.rar` para `.zip` (para facilitar a extração nativa no Windows).
 
 ---
-*Desenvolvido por Zimous.*
+
+## 🤝 Feedback e Suporte
+
+Desenvolvido por **Zimous** com foco prático em fluxo de trabalho real de estúdio, clareza na mistura e resposta musical. 
+
+Encontrou algum *bug*? Tem alguma sugestão de melhoria? 
+Sinta-se à vontade para abrir uma **[Issue](https://github.com/seu-usuario/seu-repositorio/issues)** ou entrar em contacto. O feedback de testes é sempre muito bem-vindo!
+
+---
+*Feito com ☕ e C++ por Zimous.*
