@@ -17,63 +17,64 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 
 ## 📋 Compatibilidade e Requisitos
 
-*   **Sistema Operativo:** 🖥️ **Apenas Windows** (Versão macOS em desenvolvimento).
-*   **Formato:** Exclusivamente **VST3**.
-*   **Instalação:** Os ficheiros estão compactados em `.rar`. É necessário um descompactador (WinRAR, 7-Zip).
+-   **Sistema Operativo:** 🖥️ **Apenas Windows** (Versão macOS em desenvolvimento).
+-   **Formato:** Exclusivamente **VST3**.
+-   **Instalação:** Os ficheiros estão compactados em `.rar`. É necessário um descompactador (WinRAR, 7-Zip).
 
 ---
 
-## 📦 Plugins e Estado de Desenvolvimento
+## 📦 Plugins, Downloads e Manuais do Utilizador
 
-| Plugin | Categoria | Estado |
-| :--- | :--- | :--- |
-| **Zimous UnfairKid** | Compressor / Dinâmica | 🟢 **Estável** |
-| **StageNodeSystem** (`ZS Spatial Node` & `ZS Acoustic Stage`) | Espacialização / Palco | 🟢 **Estável** |
-| **ARDOWHERE** | Processamento Analógico / Caráter | 🟢 **Estável** |
-| **Zimous Psico Comfort** | Psicoacústica / Conforto | 🟢 **Estável** |
-| **Zimo Stage (M/S)** | Processamento Mid/Side | 🟢 **Estável** |
-| **Multi-Bus Summing Mixer** | *Summing* / Bus de Mistura | 🟢 **Estável** |
-| **Compressor Estilo Fairchild** | Dinâmica / Emulação Valvulada | 🟡 **Em Desenvolvimento** |
+| Plugin | Categoria | Download (.rar / VST3) | Manual do Utilizador (PDF) | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| **Zimous_unfairKid** | Compressor Vari-Mu / Dinâmica | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous_unfairKid.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Manual%20de%20Utilizador%20%E2%80%94%20Zimous_unfairKid.pdf) | 🟢 **Estável** |
+| **Zimous Sum in G** | *Summing* Híbrido de 8 Nós | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Sum%20in%20G.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Manual%20do%20Utilizador%20%E2%80%94%20Zimous%20Sum%20in%20G.pdf) | 🟢 **Estável** |
+| **Zimous Stage** | Análise Multi-Pista & Correção | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Stage.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Manual%20de%20Utilizador%20%E2%80%94%20Zimous%20Stage.pdf) | 🟢 **Estável** |
+| **Zimous Psico Comfort** | Psicoacústica / Conforto | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Psico%20Comfort.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Manual%20do%20Utilizador%20%E2%80%94%20Zimous%20Psico%20Comfort.pdf) | 🟢 **Estável** |
+| **ARDOWHERE** | Canal Analógico Híbrido / Caráter | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ARDOWHERE.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ARDOWHERE%20-%20Manual%20do%20Utilizador.pdf) | 🟢 **Estável** |
+| **Zimous Dual Dynamics** | Dinâmica Dupla (Optical + Discrete) | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Dual%20Dynamics.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Dual%20Dynamics%20%E2%80%94%20User%20Manual.pdf) | 🟢 **Estável** |
+| **ZS Spatial Node** | Nó de Espacialização | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ZS%20Spatial%20Node.rar) | — | 🟢 **Estável** |
+| **ZS Acoustic Stage (v0.1.0)** | Orquestração Espacial / Palco | — | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ZS%20Acoustic%20Stage%20v0.1.0%20%E2%80%94%20Manual%20do%20Utilizador.pdf) | 🟢 **Estável** |
+| **Compressor Estilo Fairchild** | Dinâmica / Emulação Valvulada | — | — | 🟡 **Em Desenvolvimento** |
 
 ### Detalhes dos Plugins
 
-*   **Zimous UnfairKid:** Compressor com caráter analógico, estágios de transformador e *oversampling* integrado (modos para mistura em tempo real e maior qualidade no *export*).
-*   **StageNodeSystem:** Sistema de dois módulos para trabalhar profundidade, posicionamento espacial e sensação de palco, separando planos sonoros com clareza.
-*   **ARDOWHERE:** Modelação de caráter e cor sonora com interface temática e otimizações de desempenho.
-*   **Zimous Psico Comfort:** Focado no conforto psicoacústico e equilíbrio de escuta, reduzindo a fadiga auditiva em sessões prolongadas.
-*   **Zimo Stage (M/S):** Resolve conflitos de frequência e espaço entre o centro (*Mid*) e as laterais (*Side*).
-*   **Multi-Bus Summing Mixer:** Aglutina e soma barramentos com caráter e coesão de mistura.
-*   **Compressor Estilo Fairchild:** Inspirado na arquitetura clássica, focado em suavidade e calor harmónico.
+-   **Zimous_unfairKid:** Compressor/limitador estilo Vari-Mu com deteção híbrida pico/RMS, filtro de sidechain a 95 Hz, constantes temporais (incluindo modos `Prog`), saturação Tape/Tube e *oversampling* até 16x.
+-   **Zimous Sum in G:** Somador analógico híbrido de 8 nós (`16-in / 2-out`) com controlo individual por grupo, VU calibrado a $0\text{ VU} = -18\text{ dBFS}$, modo `Reference` para comparação limpa e *oversampling* até 8x.
+-   **Zimous Stage:** Monitorização multi-pista, deteção de conflitos e mascaramento, tabela de hierarquia por pista, modos Assistido/Autónomo, correção dinâmica/espectral/estéreo e *oversampling* em tempo real e offline.
+-   **Zimous Psico Comfort:** Analisa tensões psicoacústicas em 5 bandas (`B1` a `B5`, de 45 Hz a 3,8 kHz) com `Auto EQ` multibandas suave, indicadores `Pre` e `Post` comfort index e *oversampling* até 4x.
+-   **ARDOWHERE:** *Channel strip* analógico híbrido com percursos `Mic`/`Line`, seleção de impedância (`150R`, `600R`, `2k`), calibração automática por RMS, vozes `Velvet`/`Bite`, `Drive`, `Organic L/R`, `Noise Floor` e *oversampling* até 4x.
+-   **Zimous Dual Dynamics:** Dois estágios de compressão em série (`Optical` e `Discrete` classe A) com comutação de ordem, modo Stereo ou `Mid/Side`, transformadores (`Nickel`, `Iron`, `Steel`), `Drive`, `Valve` e *oversampling*.
+-   **ZS Spatial Node & ZS Acoustic Stage:** Sistema de orquestração espacial onde cada `ZS Spatial Node` envia posição e nível para o palco XY do `ZS Acoustic Stage`, com organização por estilo, bloqueio manual (`[MAN]`), `Room Size` e `Room Mix`.
+-   **Compressor Estilo Fairchild:** Projeto inspirado na arquitetura clássica valvulada, focado em suavidade e calor harmónico.
 
 ---
 
 ## 💻 Instalação (Windows / VST3)
 
-1. Faça o download do ficheiro `.rar` do plugin pretendido na secção de [Releases](https://github.com/zimous12m-tech/Zimous_audio_plugins/releases) (ou na página principal).
+1. Faça o download do ficheiro `.rar` do plugin pretendido na tabela acima ou na secção de [Releases](https://github.com/zimous12m-tech/Zimous_audio_plugins/releases).
 2. Extraia o ficheiro `.rar` usando o WinRAR ou 7-Zip.
 3. Copie a pasta/ficheiro `.vst3` para o diretório padrão de VST3 do seu sistema:
-   * `C:\Program Files\Common Files\VST3`
+    - `C:\Program Files\Common Files\VST3`
 4. Abra a sua DAW (Reaper, Ableton, FL Studio, etc.) e faça um *rescan* de plugins.
 
 ---
 
 ## 🛠️ Tecnologias e Arquitetura
 
-*   **Linguagem:** C++
-*   **Framework:** JUCE
-*   **Build System:** CMake
-*   **Destaques Técnicos:** *Oversampling* configurável (menor latência na mistura ao vivo e maior sobreamostragem para *render*/*export*) e otimização de CPU para uso prático em DAW.
+-   **Linguagem:** C++
+-   **Framework:** JUCE
+-   **Build System:** CMake
+-   **Destaques Técnicos:** *Oversampling* configurável (menor latência na mistura ao vivo e maior sobreamostragem para *render*/*export*) e otimização de CPU para uso prático em DAW.
 
 ---
 
 ## 📝 Histórico de Atualizações (Changelog)
 
-*   **v1.0.0 (Open Beta) - [Data Atual]**
-    *   Lançamento público inicial da suite.
-    *   Inclusão dos plugins estáveis (UnfairKid, StageNodeSystem, ARDOWHERE, Psico Comfort, Zimo Stage, Summing Mixer).
-    *   Disponibilização do protótipo do Compressor Fairchild para testes.
-
-*(Nota: À medida que atualizar os plugins, adicione novas linhas aqui para gerar confiança nos utilizadores).*
+-   **v1.0.0 (Open Beta) - [Data Atual]**
+    -   Lançamento público inicial da suite com pacotes `.rar` e manuais do utilizador em PDF.
+    -   Inclusão dos plugins estáveis (`Zimous_unfairKid`, `Zimous Sum in G`, `Zimous Stage`, `Zimous Psico Comfort`, `ARDOWHERE`, `Zimous Dual Dynamics`, `ZS Spatial Node` e `ZS Acoustic Stage`).
+    -   Disponibilização do protótipo do Compressor Fairchild em desenvolvimento.
 
 ---
 
@@ -81,9 +82,9 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 
 Este é um projeto independente e o teu feedback é o que dita o seu futuro.
 
-*   **Encontraste um Bug?** Por favor, abre uma [Issue](https://github.com/zimous12m-tech/Zimous_audio_plugins/issues) detalhando a tua DAW, sistema operativo e o problema.
-*   **Tens sugestões de melhorias?** Podes usar as *Issues* ou entrar em contacto.
-*   **Testaste noutra DAW?** Partilha a tua experiência!
+-   **Encontraste um Bug?** Por favor, abre uma [Issue](https://github.com/zimous12m-tech/Zimous_audio_plugins/issues) detalhando a tua DAW, sistema operativo e o problema.
+-   **Tens sugestões de melhorias?** Podes usar as *Issues* ou entrar em contacto.
+-   **Testaste noutra DAW?** Partilha a tua experiência!
 
 **Contacto Direto:** [Adicionar o teu email ou link para redes sociais, ex: Instagram/X]
 
