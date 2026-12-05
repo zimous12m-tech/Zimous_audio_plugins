@@ -5,75 +5,231 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zimous VST3 Audio Plugins Suite</title>
 
-  <meta name="description" content="Coleção de plugins de áudio VST3 em C++, JUCE e CMake para mistura, dinâmica, espacialização e conforto psicoacústico." />
+  <meta name="description" content="Coleção de plugins de áudio VST3 desenvolvidos em C++, JUCE e CMake para mistura, dinâmica, espacialização, summing e conforto psicoacústico." />
 
+  <!-- Open Graph (WhatsApp, Telegram, Discord, etc.) -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://zimous12m-tech.github.io/Zimous_audio_plugins/" />
   <meta property="og:title" content="Zimous VST3 Audio Plugins Suite" />
-  <meta property="og:description" content="Plugins VST3 em C++ e JUCE: Zimous UnfairKid, StageNodeSystem, ARDOWHERE, Zimous Psico Comfort, Zimo Stage e mais." />
-  <meta property="og:image" content="https://zimous12m-tech.github.io/Zimous_audio_plugins/assets/logo_zimous.png" />
+  <meta property="og:description" content="Zimous_unfairKid, ZS Spatial Node, ARDOWHERE, Zimous Psico Comfort, Zimous Stage, Zimous Sum in G e Zimous Dual Dynamics." />
+  <meta property="og:image" content="https://zimous12m-tech.github.io/Zimous_audio_plugins/logo_zimous.png" />
+  <meta property="og:image:secure_url" content="https://zimous12m-tech.github.io/Zimous_audio_plugins/logo_zimous.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="1200" />
 
+  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Zimous VST3 Audio Plugins Suite" />
-  <meta name="twitter:description" content="Coleção de plugins de áudio VST3 desenvolvidos em C++ com JUCE e CMake." />
-  <meta name="twitter:image" content="https://zimous12m-tech.github.io/Zimous_audio_plugins/assets/logo_zimous.png" />
+  <meta name="twitter:description" content="Coleção de plugins de áudio VST3 em C++, JUCE e CMake." />
+  <meta name="twitter:image" content="https://zimous12m-tech.github.io/Zimous_audio_plugins/logo_zimous.png" />
 
   <style>
+    :root {
+      --bg: #090b0e;
+      --card: #12161d;
+      --border: #232a36;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-btn: #0284c7;
+      --accent-btn-hover: #0369a1;
+    }
+
+    * { box-sizing: border-box; }
+
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #0b0d10;
-      color: #f1f5f9;
-      display: flex;
-      min-height: 100vh;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 24px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 32px 16px;
     }
-    .card {
-      max-width: 520px;
-      background: #141820;
-      border: 1px solid #262d3a;
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 32px 24px;
+      padding: 28px 24px;
+      text-align: center;
+      margin-bottom: 24px;
     }
-    img {
-      width: 160px;
-      height: 160px;
+
+    .logo {
+      width: 132px;
+      height: 132px;
       object-fit: contain;
       border-radius: 16px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
+      background: #000;
     }
+
     h1 {
-      margin: 0 0 10px;
-      font-size: 1.5rem;
+      margin: 0 0 8px;
+      font-size: 1.65rem;
     }
-    p {
+
+    .subtitle {
       margin: 0 0 20px;
-      color: #94a3b8;
-      line-height: 1.5;
+      color: var(--muted);
     }
-    a.btn {
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .btn {
       display: inline-block;
-      padding: 12px 20px;
+      padding: 10px 18px;
       border-radius: 10px;
-      background: #2563eb;
-      color: #fff;
       text-decoration: none;
       font-weight: 600;
+      font-size: 0.95rem;
+      background: var(--accent-btn);
+      color: #fff;
+    }
+
+    .btn:hover { background: var(--accent-btn-hover); }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .plugin-card {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .plugin-name {
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--accent);
+    }
+
+    .plugin-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .plugin-card a {
+      font-size: 0.88rem;
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    .note {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    code {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 6px;
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <img src="assets/logo_zimous.png" alt="Logo Zimous" />
-    <h1>Zimous VST3 Audio Plugins</h1>
-    <p>Coleção de plugins VST3 em C++, JUCE e CMake para mistura, dinâmica, espacialização e conforto psicoacústico.</p>
-    <a class="btn" href="https://github.com/zimous12m-tech/Zimous_audio_plugins">Ver no GitHub</a>
+  <div class="container">
+    <header class="hero">
+      <img src="logo_zimous.png" alt="Logo Zimous Audio Plugins" class="logo" />
+      <h1>Zimous VST3 Audio Plugins</h1>
+      <p class="subtitle">
+        Plugins de áudio <strong>VST3</strong> (Windows) desenvolvidos em <strong>C++</strong>, <strong>JUCE</strong> e <strong>CMake</strong>.
+      </p>
+      <div class="actions">
+        <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins" class="btn">Ver Repositório no GitHub</a>
+        <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/issues" class="btn secondary">Reportar Bug / Feedback</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Pacotes Disponíveis (.rar / VST3)</h2>
+      <div class="grid">
+        <div class="plugin-card">
+          <div class="plugin-name">Zimous_unfairKid</div>
+          <div class="plugin-desc">Compressor com caráter analógico, estágios de transformador e oversampling.</div>
+          <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous_unfairKid.rar">Download .rar</a>
+        </div>
+
+        <div class="plugin-card">
+          <div class="plugin-name">ZS Spatial Node</div>
+          <div class="plugin-desc">Controlo e gestão espacial para profundidade e separação de planos.</div>
+          <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ZS%20Spatial%20Node.rar">Download .rar</a>
+        </div>
+
+        <div class="plugin-card">
+          <div class="plugin-name">ARDOWHERE</div>
+          <div class="plugin-desc">Processamento analógico, caráter e interface otimizada para mistura.</div>
+          <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ARDOWHERE.rar">Download .rar</a>
+        </div>
+
+        <div class="plugin-card">
+          <div class="plugin-name">Zimous Psico Comfort</div>
+          <div class="plugin-desc">Equilíbrio psicoacústico e conforto auditivo em sessões prolongadas.</div>
+          <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Psico%20Comfort.rar">Download .rar</a>
+        </div>
+
+        <div class="plugin-card">
+          <div class="plugin-name">Zimous Stage</div>
+          <div class="plugin-desc">Processamento Mid/Side para resolução de conflitos e palco estéreo.</div>
+          <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Stage.rar">Download .rar</a>
+        </div>
+
+        <div class="plugin-card">
+          <div class="plugin-name">Zimous Sum in G</div>
+          <div class="plugin-desc">Summing mixer para aglutinar barramentos e canais com coesão.</div>
+          <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Sum%20in%20G.rar">Download .rar</a>
+        </div>
+
+        <div class="plugin-card">
+          <div class="plugin-name">Zimous Dual Dynamics</div>
+          <div class="plugin-desc">Processamento dinâmico duplo para controlo de transientes e densidade.</div>
+          <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Dual%20Dynamics.rar">Download .rar</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Instalação rápida (Windows)</h2>
+      <p class="note">
+        Extrai o ficheiro <code>.rar</code> e copia o plugin <code>.vst3</code> para <code>C:\Program Files\Common Files\VST3</code>. Depois faz <em>rescan</em> na tua DAW.
+      </p>
+    </section>
   </div>
 </body>
 </html>
