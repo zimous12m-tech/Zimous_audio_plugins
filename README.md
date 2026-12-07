@@ -36,7 +36,6 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 | **Zimous Dual Dynamics** | Dinâmica Dupla (Optical + Discrete) | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Dual%20Dynamics.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/Zimous%20Dual%20Dynamics%20%E2%80%94%20User%20Manual.pdf) | 🟢 **Estável** |
 | **ZS Spatial Node** | Nó de Espacialização | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ZS%20Spatial%20Node.rar) | — | 🟢 **Estável** |
 | **ZS Acoustic Stage (v0.1.0)** | Orquestração Espacial / Palco | — | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/ZS%20Acoustic%20Stage%20v0.1.0%20%E2%80%94%20Manual%20do%20Utilizador.pdf) | 🟢 **Estável** |
-| **Compressor Estilo Fairchild** | Dinâmica / Emulação Valvulada | — | — | 🟡 **Em Desenvolvimento** |
 
 ### Detalhes dos Plugins
 
@@ -48,7 +47,6 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 -   **ARDOWHERE:** *Channel strip* analógico híbrido com percursos `Mic`/`Line`, seleção de impedância (`150R`, `600R`, `2k`), calibração automática por RMS, vozes `Velvet`/`Bite`, `Drive`, `Organic L/R`, `Noise Floor` e *oversampling* até 4x.
 -   **Zimous Dual Dynamics:** Dois estágios de compressão em série (`Optical` e `Discrete` classe A) com comutação de ordem, modo Stereo ou `Mid/Side`, transformadores (`Nickel`, `Iron`, `Steel`), `Drive`, `Valve` e *oversampling*.
 -   **ZS Spatial Node & ZS Acoustic Stage:** Sistema de orquestração espacial onde cada `ZS Spatial Node` envia posição e nível para o palco XY do `ZS Acoustic Stage`, com organização por estilo, bloqueio manual (`[MAN]`), `Room Size` e `Room Mix`.
--   **Compressor Estilo Fairchild:** Projeto inspirado na arquitetura clássica valvulada, focado em suavidade e calor harmónico.
 
 ---
 
@@ -76,7 +74,6 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 -   **v1.0.0 (Open Beta) - [Data Atual]**
     -   Lançamento público inicial da suite com pacotes `.rar` e manuais do utilizador em PDF.
     -   Inclusão dos plugins estáveis (`ZIMOUS TAPE`, `Zimous_unfairKid`, `Zimous Sum in G`, `Zimous Stage`, `Zimous Psico Comfort`, `ARDOWHERE`, `Zimous Dual Dynamics`, `ZS Spatial Node` e `ZS Acoustic Stage`).
-    -   Disponibilização do protótipo do Compressor Fairchild em desenvolvimento.
 
 ---
 
