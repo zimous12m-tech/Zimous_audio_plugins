@@ -27,6 +27,7 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 
 | Plugin | Categoria | Download (.rar / VST3) | Manual do Utilizador (PDF) | Estado |
 | :--- | :--- | :--- | :--- | :--- |
+| **Zimous D-ass-R** | Limpeza Vocal / De-Ess, De-Hum, De-Click & EQ Harmónico | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20D-ass-R.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/Manual%20do%20Utilizador%20-%20Zimous%20D-ass-R.pdf) | 🟢 **Estável** |
 | **ZIMOUS TAPE** | Saturação / Fita Magnética | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ZIMOUS%20TAPE.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/ZIMOUS%20TAPE%20%E2%80%94%20Manual%20do%20Utilizador.pdf) | 🟢 **Estável** |
 | **Zimous_unfairKid** | Compressor Vari-Mu / Dinâmica | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous_unfairKid.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/Manual%20de%20Utilizador%20%E2%80%94%20Zimous_unfairKid.pdf) | 🟢 **Estável** |
 | **Zimous Sum in G** | *Summing* Híbrido de 8 Nós | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20Sum%20in%20G.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/Manual%20do%20Utilizador%20%E2%80%94%20Zimous%20Sum%20in%20G.pdf) | 🟢 **Estável** |
@@ -39,6 +40,7 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 
 ### Detalhes dos Plugins
 
+-   **Zimous D-ass-R:** Processador integrado com cadeia interna `De-Click` → `De-Hum` (`Auto` / `50 Hz` / `60 Hz`) → `Harmonic f0 Nasal EQ` (com deteção de fundamental e `HOLD f0`) → `De-Ess & Pain` (`SIBILANCE`, `PAIN 2-5K` e `THRESH`), medição VU (`0 VU = -18 dBFS`), medidor `REDUC dB` e *oversampling* até 8x.
 -   **ZIMOUS TAPE:** Emulação de gravação magnética em seis estágios (`RecordHead`, histerese magnética, `PlaybackHead`, transporte de fita, ruído magnético e saída) com velocidades `15 IPS` (bronze), `30 IPS` (prata) e `45 IPS` (grafite), controlos de `INPUT`, `SAT`, `MIX`, `OUTPUT` e *oversampling* até 8x.
 -   **Zimous_unfairKid:** Compressor/limitador estilo Vari-Mu com deteção híbrida pico/RMS, filtro de sidechain a 95 Hz, constantes temporais (incluindo modos `Prog`), saturação Tape/Tube e *oversampling* até 16x.
 -   **Zimous Sum in G:** Somador analógico híbrido de 8 nós (`16-in / 2-out`) com controlo individual por grupo, VU calibrado a $0\text{ VU} = -18\text{ dBFS}$, modo `Reference` para comparação limpa e *oversampling* até 8x.
@@ -73,7 +75,7 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 
 -   **v1.0.0 (Open Beta) - [Data Atual]**
     -   Lançamento público inicial da suite com pacotes `.rar` e manuais do utilizador em PDF.
-    -   Inclusão dos plugins estáveis (`ZIMOUS TAPE`, `Zimous_unfairKid`, `Zimous Sum in G`, `Zimous Stage`, `Zimous Psico Comfort`, `ARDOWHERE`, `Zimous Dual Dynamics`, `ZS Spatial Node` e `ZS Acoustic Stage`).
+    -   Inclusão dos plugins estáveis (`Zimous D-ass-R`, `ZIMOUS TAPE`, `Zimous_unfairKid`, `Zimous Sum in G`, `Zimous Stage`, `Zimous Psico Comfort`, `ARDOWHERE`, `Zimous Dual Dynamics`, `ZS Spatial Node` e `ZS Acoustic Stage`).
 
 ---
 
