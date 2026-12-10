@@ -48,7 +48,7 @@
     }
 
     .container {
-      max-width: 820px;
+      max-width: 920px;
       margin: 0 auto;
     }
 
@@ -121,8 +121,8 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
     }
 
     .plugin-card {
@@ -133,6 +133,34 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+
+    .plugin-thumb {
+      width: 100%;
+      height: 155px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+      background: #000;
+      display: block;
+    }
+
+    .stage-thumbs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .stage-thumbs img {
+      width: 100%;
+      height: 155px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #000;
+      display: block;
     }
 
     .plugin-name {
@@ -196,6 +224,7 @@
       <div class="grid">
         <div class="plugin-card">
           <div>
+            <a href="img/img_d_ass_r.png" target="_blank"><img src="img/img_d_ass_r.png" alt="Interface Zimous D-ass-R" class="plugin-thumb" /></a>
             <div class="plugin-name">Zimous D-ass-R</div>
             <div class="plugin-desc">Processador integrado de De-Ess & Pain, De-Hum (50/60 Hz), De-Click e Harmonic f0 Nasal EQ com oversampling até 8x.</div>
           </div>
@@ -208,6 +237,7 @@
 
         <div class="plugin-card">
           <div>
+            <a href="img/img_tape.png" target="_blank"><img src="img/img_tape.png" alt="Interface ZIMOUS TAPE" class="plugin-thumb" /></a>
             <div class="plugin-name">ZIMOUS TAPE</div>
             <div class="plugin-desc">Sistema de gravação magnética em 6 estágios com velocidades 15/30/45 IPS, saturação, mix paralelo e oversampling até 8x.</div>
           </div>
@@ -220,6 +250,7 @@
 
         <div class="plugin-card">
           <div>
+            <a href="img/img_unfairkid.png" target="_blank"><img src="img/img_unfairkid.png" alt="Interface Zimous_unfairKid" class="plugin-thumb" /></a>
             <div class="plugin-name">Zimous_unfairKid</div>
             <div class="plugin-desc">Compressor/limitador estilo Vari-Mu com constantes temporais, saturação Tape/Tube e oversampling até 16x.</div>
           </div>
@@ -232,6 +263,7 @@
 
         <div class="plugin-card">
           <div>
+            <a href="img/img_sum_in_g.png" target="_blank"><img src="img/img_sum_in_g.png" alt="Interface Zimous Sum in G" class="plugin-thumb" /></a>
             <div class="plugin-name">Zimous Sum in G</div>
             <div class="plugin-desc">Somador analógico híbrido de 8 nós (16-in / 2-out) com modo Reference, VU (-18 dBFS) e oversampling até 8x.</div>
           </div>
@@ -244,6 +276,7 @@
 
         <div class="plugin-card">
           <div>
+            <a href="img/img_stage.png" target="_blank"><img src="img/img_stage.png" alt="Interface Zimous Stage" class="plugin-thumb" /></a>
             <div class="plugin-name">Zimous Stage</div>
             <div class="plugin-desc">Monitorização multi-pista, deteção de conflitos/mascaramento, hierarquia, correção dinâmica/espectral/estéreo e OS.</div>
           </div>
@@ -256,6 +289,7 @@
 
         <div class="plugin-card">
           <div>
+            <a href="img/img_psico_comfort.png" target="_blank"><img src="img/img_psico_comfort.png" alt="Interface Zimous Psico Comfort" class="plugin-thumb" /></a>
             <div class="plugin-name">Zimous Psico Comfort</div>
             <div class="plugin-desc">Análise em 5 bandas (B1–B5) e compressão dinâmica suave com Auto EQ para conforto psicoacústico e controlo de fadiga.</div>
           </div>
@@ -268,6 +302,7 @@
 
         <div class="plugin-card">
           <div>
+            <a href="img/img_ardowhere.png" target="_blank"><img src="img/img_ardowhere.png" alt="Interface ARDOWHERE" class="plugin-thumb" /></a>
             <div class="plugin-name">ARDOWHERE</div>
             <div class="plugin-desc">Channel strip analógico híbrido (Mic/Line, impedância Z, Auto Cal, Velvet/Bite, Drive, Organic L/R, Noise Floor e OS).</div>
           </div>
@@ -278,8 +313,12 @@
 
         <div class="plugin-card">
           <div>
+            <div class="stage-thumbs">
+              <a href="img/zs_stage.png" target="_blank"><img src="img/zs_stage.png" alt="Instância mãe ZS Stage" /></a>
+              <a href="img/zs_node.png" target="_blank"><img src="img/zs_node.png" alt="Instância de pista ZS Node" /></a>
+            </div>
             <div class="plugin-name">ZS Stage / Spatial Node (1 plugin · 2 instâncias)</div>
-            <div class="plugin-desc">Plugin único com duas instâncias ligadas por sessão: <strong>ZS Acoustic Stage</strong> (palco XY, estilos e sala) e <strong>ZS Spatial Node</strong> (envio de posição e nível por pista).</div>
+            <div class="plugin-desc">Plugin único com duas instâncias ligadas pela mesma sessão: <strong>STAGE</strong> (palco XY, estilos e sala) e <strong>NODE</strong> (envio de posição X/Y/Z e categoria por pista).</div>
           </div>
           <div class="links-row">
             <a href="https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ZS%20Spatial%20Node.rar">Download .rar</a>
@@ -290,6 +329,7 @@
 
         <div class="plugin-card">
           <div>
+            <a href="img/img_dual_dynamics.png" target="_blank"><img src="img/img_dual_dynamics.png" alt="Interface Zimous Dual Dynamics" class="plugin-thumb" /></a>
             <div class="plugin-name">Zimous Dual Dynamics</div>
             <div class="plugin-desc">Estágios Optical e Discrete em série com Mid/Side, transformadores (Nickel/Iron/Steel), Drive, Valve e oversampling.</div>
           </div>
