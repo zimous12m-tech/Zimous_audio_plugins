@@ -27,6 +27,7 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 
 | Interface | Plugin | Categoria | Download (.rar / VST3) | Manual do Utilizador (PDF) | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| <img src="img/img_ehcu_bom.png" width="160" alt="EhCu_Bom" /> | **EhCu_Bom** | EQ 8 Bandas / Dynamic EQ / Multiband / Harmónicos | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/EhCu_Bom.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/EhCu_Bom%20Manual%20do%20Utilizador.pdf) | 🟢 **Estável** |
 | <img src="img/img_d_ass_r.png" width="160" alt="Zimous D-ass-R" /> | **Zimous D-ass-R** | Limpeza Vocal / De-Ess, De-Hum, De-Click & EQ Harmónico | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous%20D-ass-R.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/Manual%20do%20Utilizador%20-%20Zimous%20D-ass-R.pdf) | 🟢 **Estável** |
 | <img src="img/img_tape.png" width="160" alt="ZIMOUS TAPE" /> | **ZIMOUS TAPE** | Saturação / Fita Magnética | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/ZIMOUS%20TAPE.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/ZIMOUS%20TAPE%20%E2%80%94%20Manual%20do%20Utilizador.pdf) | 🟢 **Estável** |
 | <img src="img/img_unfairkid.png" width="160" alt="Zimous_unfairKid" /> | **Zimous_unfairKid** | Compressor Vari-Mu / Dinâmica | [Download .rar](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/Zimous_unfairKid.rar) | [Manual PDF](https://github.com/zimous12m-tech/Zimous_audio_plugins/raw/main/manuals/Manual%20de%20Utilizador%20%E2%80%94%20Zimous_unfairKid.pdf) | 🟢 **Estável** |
@@ -39,6 +40,7 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 
 ### Detalhes dos Plugins
 
+-   **EhCu_Bom:** Equalizador paramétrico de 8 bandas com analisador FFT e curva interativa, modos de fase (`Zero Latency`, `Minimum Phase`, `Natural Phase`, `Linear Phase`), modos estéreo (`Stereo`, `MidSide`, `DualMono`), `Sidechain` interno/externo, `Dynamic EQ`, `Multiband`, saturação harmónica `Harmonic EQ (H1–H5)`, monitorização `Isolation / Monitor` (`Isolated` ou `Delta`), `Master` e *oversampling* (`Off`, `2x`, `4x`, `8x`)[cite: 20, 21, 22, 23, 24].
 -   **Zimous D-ass-R:** Processador integrado com cadeia interna `De-Click` → `De-Hum` (`Auto` / `50 Hz` / `60 Hz`) → `Harmonic f0 Nasal EQ` (com deteção de fundamental e `HOLD f0`) → `De-Ess & Pain` (`SIBILANCE`, `PAIN 2-5K` e `THRESH`), medição VU (`0 VU = -18 dBFS`), medidor `REDUC dB` e *oversampling* até 8x.
 -   **ZIMOUS TAPE:** Emulação de gravação magnética em seis estágios (`RecordHead`, histerese magnética, `PlaybackHead`, transporte de fita, ruído magnético e saída) com velocidades `15 IPS` (bronze), `30 IPS` (prata) e `45 IPS` (grafite), controlos de `INPUT`, `SAT`, `MIX`, `OUTPUT` e *oversampling* até 8x.
 -   **Zimous_unfairKid:** Compressor/limitador estilo Vari-Mu com deteção híbrida pico/RMS, filtro de sidechain a 95 Hz, constantes temporais (incluindo modos `Prog`), saturação Tape/Tube e *oversampling* até 16x.
@@ -46,7 +48,7 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 -   **Zimous Stage:** Monitorização multi-pista, deteção de conflitos e mascaramento, tabela de hierarquia por pista, modos Assistido/Autónomo, correção dinâmica/espectral/estéreo e *oversampling* em tempo real e offline.
 -   **Zimous Psico Comfort:** Analisa tensões psicoacústicas em 5 bandas (`B1` a `B5`, de 45 Hz a 3,8 kHz) com `Auto EQ` multibandas suave, indicadores `Pre` e `Post` comfort index e *oversampling* até 4x.
 -   **ARDOWHERE:** *Channel strip* analógico híbrido com percursos `Mic`/`Line`, seleção de impedância (`150R`, `600R`, `2k`), calibração automática por RMS, vozes `Velvet`/`Bite`, `Drive`, `Organic L/R`, `Noise Floor` e *oversampling* até 4x.
--   **ZS Stage / Spatial Node (1 plugin · 2 instâncias):** Plugin único com duas instâncias ligadas por sessão — o **ZS Spatial Node** nas pistas (envia posição e nível) e o **ZS Acoustic Stage** (palco XY, organização por estilo, bloqueio manual `[MAN]`, `Room Size` e `Room Mix`).
+-   **ZS Stage / Spatial Node (1 plugin · 2 instâncias):** Plugin único com duas instâncias ligadas pela mesma sessão — o **ZS Spatial Node** nas pistas (envia posição e nível) e o **ZS Acoustic Stage** (palco XY, organização por estilo, bloqueio manual `[MAN]`, `Room Size` e `Room Mix`).
 -   **Zimous Dual Dynamics:** Dois estágios de compressão em série (`Optical` e `Discrete` classe A) com comutação de ordem, modo Stereo ou `Mid/Side`, transformadores (`Nickel`, `Iron`, `Steel`), `Drive`, `Valve` e *oversampling*.
 
 ---
@@ -74,7 +76,7 @@ O objetivo da **Zimous** é construir ferramentas práticas para o fluxo de trab
 
 -   **v1.0.0 (Open Beta) - [Data Atual]**
     -   Lançamento público inicial da suite com pacotes `.rar` e manuais do utilizador em PDF.
-    -   Inclusão dos plugins estáveis (`Zimous D-ass-R`, `ZIMOUS TAPE`, `Zimous_unfairKid`, `Zimous Sum in G`, `Zimous Stage`, `Zimous Psico Comfort`, `ARDOWHERE`, `ZS Stage / Spatial Node` e `Zimous Dual Dynamics`).
+    -   Inclusão dos plugins estáveis (`EhCu_Bom`, `Zimous D-ass-R`, `ZIMOUS TAPE`, `Zimous_unfairKid`, `Zimous Sum in G`, `Zimous Stage`, `Zimous Psico Comfort`, `ARDOWHERE`, `ZS Stage / Spatial Node` e `Zimous Dual Dynamics`)[cite: 20].
 
 ---
 
